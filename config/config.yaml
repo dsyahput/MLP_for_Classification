@@ -1,0 +1,16 @@
+data:
+  path: "dataset/mobile_phone_price.csv"
+  target_column: "price_range"   
+  test_size: 0.2
+  num_classes: 4        
+
+training:
+  num_epochs: 500
+  batch_size: 16
+  learning_rate: 0.001
+  patience: null
+
+model:
+  hidden_layers: [16, 8]
+  activation: "tanh"
+  task: "multiclass"          
